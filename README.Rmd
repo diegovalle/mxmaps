@@ -77,4 +77,7 @@ mxmunicipio_choropleth(df_mxmunicipio_2025,
 
 ## Contributors
 
-* [robibgeophy](https://github.com/robibgeophy)
+Thanks to all the contributors to mxmaps:
+
+- [Diego Valle-Jones](https://github.com/diegovalle)
+- [Roberto Garza](https://github.com/robibgeophy)
