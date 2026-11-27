@@ -10,7 +10,7 @@ output:
 ---
 
 Master: [![R build status](https://github.com/diegovalle/mxmaps/workflows/R-CMD-check/badge.svg)](https://github.com/diegovalle/mxmaps/actions)
-[![Coverage Status](https://coveralls.io/repos/github/diegovalle/mxmaps/badge.svg?branch=master)](https://coveralls.io/github/diegovalle/mxmaps?branch=master)
+[![codecov](https://codecov.io/gh/diegovalle/mxmaps/graph/badge.svg?token=9MCUkRiXqi)](https://codecov.io/gh/diegovalle/mxmaps)
 
 |              |                                                                          |
 |--------------|--------------------------------------------------------------------------|
