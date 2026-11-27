@@ -38,4 +38,4 @@ Suggests:
 Depends:
     R (>= 4.1.0)
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
