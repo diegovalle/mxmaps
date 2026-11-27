@@ -45,7 +45,7 @@ Population estimates taken from the
 The latitude and longitude of the localidad cabecera of each municipio come from the
 \href{https://www.inegi.org.mx/app/ageeml/}{Catálogo Único de Claves
 de Áreas Geoestadísticas Estatales, Municipales y Localidades} 2026/AGO
-The metro areas come from Las metrópolis de México, 2020. Tipificación de municipios
-\href{https://www.datos.gob.mx/dataset/metropolis_mexico_2020/resource/e7284215-f596-4025-9b5d-67c12eb84a4f?utm_source=chatgpt.com}{CONAPO}
+Metro areas come from Las metrópolis de México, 2020. Tipificación de municipios
+\href{https://www.gob.mx/sedatu/documentos/metropolis-de-mexico-2020}{CONAPO}
 }
 \keyword{data}
