@@ -1,3 +1,7 @@
+# mxmaps 20250.0.1
+
+* Update links to the CONAPO metro areas website
+
 # mxmaps 2025.0.0
 
 * Update the state and municipios maps with those from the Encuesta Intercensal 2025
